@@ -1,0 +1,21 @@
+{
+  "estado": "OK",
+  "artefactos_identicos": [
+    "01_negocio.json",
+    "02_datos.json",
+    "03_preparacion.json",
+    "04_modelado.json",
+    "05_evaluacion.json",
+    "06_despliegue.json",
+    "cursos_preparados.csv",
+    "informe.html"
+  ],
+  "sha256_evaluacion": "4a893a632a8f2c48ad2bd0e3b1eecd81abf329dbb8f5a1bb978580610bc4e371",
+  "comprobaciones": [
+    "integridad snapshot",
+    "balance de preparación",
+    "tamaño de grupos",
+    "rango silhouette",
+    "doble ejecución offline idéntica"
+  ]
+}

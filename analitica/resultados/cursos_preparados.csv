@@ -1,0 +1,767 @@
+id,escuela,curso,creditos,ht,hp,proporcion_practica,grupo
+1,Arquitectura y Urbanismo,Expresión Gráfica I,3,2,2,0.5,4
+2,Arquitectura y Urbanismo,Capacidades Comunicativas I,2,1,2,0.66666667,2
+3,Arquitectura y Urbanismo,Diseño Arquitectónico I,4,2,4,0.66666667,1
+4,Arquitectura y Urbanismo,Formación y Desarrollo Integral I,2,2,0,0.0,3
+5,Arquitectura y Urbanismo,Informática,2,1,2,0.66666667,2
+6,Arquitectura y Urbanismo,Fundamentos de la Matematica,3,2,2,0.5,4
+7,Arquitectura y Urbanismo,Salud y Cultura Física I,3,2,2,0.5,4
+8,Arquitectura y Urbanismo,Técnicas de Estudio e Investigación,2,1,2,0.66666667,2
+9,Arquitectura y Urbanismo,Diseño Arquitectónico III,5,2,6,0.75,5
+10,Arquitectura y Urbanismo,Educación para la Vida I,1,0,2,1.0,2
+11,Arquitectura y Urbanismo,Estadística Descriptiva e Inferencial,3,3,0,0.0,3
+12,Arquitectura y Urbanismo,Expresión Gráfica III,3,2,2,0.5,4
+13,Arquitectura y Urbanismo,Física,3,2,2,0.5,4
+14,Arquitectura y Urbanismo,Formación y Desarrollo Integral III,2,2,0,0.0,3
+15,Arquitectura y Urbanismo,Introducción a la Filosofía,2,2,0,0.0,3
+16,Arquitectura y Urbanismo,Topografía y Geomática,3,2,2,0.5,4
+17,Arquitectura y Urbanismo,Historia y Teoría de la Arquitectura II,3,3,0,0.0,3
+18,Arquitectura y Urbanismo,Construcción II,3,2,2,0.5,4
+19,Arquitectura y Urbanismo,Diseño Arquitectónico V,5,2,6,0.75,5
+20,Arquitectura y Urbanismo,Educación para la Vida III,1,0,2,1.0,2
+21,Arquitectura y Urbanismo,Electivo I,2,1,2,0.66666667,2
+22,Arquitectura y Urbanismo,Estructuras II,3,2,2,0.5,4
+23,Arquitectura y Urbanismo,Formación y Desarrollo Integral V,2,2,0,0.0,3
+24,Arquitectura y Urbanismo,Urbanismo II,3,2,2,0.5,4
+25,Arquitectura y Urbanismo,Arquitectura Bioclimática I,3,2,2,0.5,4
+26,Arquitectura y Urbanismo,Construcción IV,3,2,2,0.5,4
+27,Arquitectura y Urbanismo,Diseño Arquitectónico VII,6,2,8,0.8,5
+28,Arquitectura y Urbanismo,Estructuras IV,3,2,2,0.5,4
+29,Arquitectura y Urbanismo,Formación y Desarrollo Integral VII,2,2,0,0.0,3
+30,Arquitectura y Urbanismo,Historia y Teoría de la Arquitectura IV,3,3,0,0.0,3
+31,Arquitectura y Urbanismo,Urbanismo IV,3,2,2,0.5,4
+32,Arquitectura y Urbanismo,Diseño Arquitectónico IX,7,2,10,0.83333333,5
+33,Arquitectura y Urbanismo,Formación y Desarrollo Integral IX,2,2,0,0.0,3
+34,Arquitectura y Urbanismo,Gerencia y Gestión de Proyectos I,3,3,0,0.0,3
+35,Arquitectura y Urbanismo,Prácticas Pre Profesionales I,4,1,6,0.85714286,1
+36,Arquitectura y Urbanismo,Seminario de Tecnología y Construcción,3,2,2,0.5,4
+37,Arquitectura y Urbanismo,Tesis I,3,3,0,0.0,3
+38,Arquitectura y Urbanismo,Cálculo Diferencial e Integral,3,2,2,0.5,4
+39,Arquitectura y Urbanismo,Capacidades Comunicativas II,2,1,2,0.66666667,2
+40,Arquitectura y Urbanismo,Diseño Arquitectónico II,4,2,4,0.66666667,1
+41,Arquitectura y Urbanismo,Expresión Gráfica II,3,2,2,0.5,4
+42,Arquitectura y Urbanismo,Formación y Desarrollo Integral II,2,2,0,0.0,3
+43,Arquitectura y Urbanismo,Geometría Descriptiva,3,2,2,0.5,4
+44,Arquitectura y Urbanismo,Liderazgo y Desarrollo Personal,2,2,0,0.0,3
+45,Arquitectura y Urbanismo,Salud y Cultura Física II,3,2,2,0.5,4
+46,Arquitectura y Urbanismo,Construcción I,3,2,2,0.5,4
+47,Arquitectura y Urbanismo,Diseño Arquitectónico IV,5,2,6,0.75,5
+48,Arquitectura y Urbanismo,Educación para la Vida II,1,0,2,1.0,2
+49,Arquitectura y Urbanismo,Estructuras I,3,2,2,0.5,4
+50,Arquitectura y Urbanismo,Expresión Gráfica IV,3,2,2,0.5,4
+51,Arquitectura y Urbanismo,Formación y Desarrollo Integral IV,2,2,0,0.0,3
+52,Arquitectura y Urbanismo,Historia y Teoría de la Arquitectura I,3,3,0,0.0,3
+53,Arquitectura y Urbanismo,Urbanismo I,3,2,2,0.5,4
+54,Arquitectura y Urbanismo,Construcción III,3,2,2,0.5,4
+55,Arquitectura y Urbanismo,Diseño Arquitectónico VI,5,2,6,0.75,5
+56,Arquitectura y Urbanismo,Educación para la Vida IV,1,0,2,1.0,2
+57,Arquitectura y Urbanismo,Electivo II,2,1,2,0.66666667,2
+58,Arquitectura y Urbanismo,Estructuras III,3,2,2,0.5,4
+59,Arquitectura y Urbanismo,Formación y Desarrollo Integral VI,2,2,0,0.0,3
+60,Arquitectura y Urbanismo,Historia y Teoría de la Arquitectura III,3,3,0,0.0,3
+61,Arquitectura y Urbanismo,Urbanismo III,3,2,2,0.5,4
+62,Arquitectura y Urbanismo,Arquitectura Bioclimática II,3,2,2,0.5,4
+63,Arquitectura y Urbanismo,Arquitectura Paisajista,3,2,2,0.5,4
+64,Arquitectura y Urbanismo,Diseño Arquitectónico VIII,6,2,8,0.8,5
+65,Arquitectura y Urbanismo,Diseño de Interiores,3,2,2,0.5,4
+66,Arquitectura y Urbanismo,Formación y Desarrollo Integral VIII,2,2,0,0.0,3
+67,Arquitectura y Urbanismo,Intervención en Patrimonio Urbano y Arquitectónico,3,2,2,0.5,4
+68,Arquitectura y Urbanismo,Seminario de Urbanismo,3,2,2,0.5,4
+69,Arquitectura y Urbanismo,Diseño Arquitectónico X,7,2,10,0.83333333,5
+70,Arquitectura y Urbanismo,Formación y Desarrollo Integral X,2,2,0,0.0,3
+71,Arquitectura y Urbanismo,Gerencia y Gestión de Proyectos II,3,3,0,0.0,3
+72,Arquitectura y Urbanismo,Prácticas Pre Profesionales II,4,1,6,0.85714286,1
+73,Arquitectura y Urbanismo,Seminario de Historia y Teoría de la Arquitectura,3,2,2,0.5,4
+74,Arquitectura y Urbanismo,Tesis II,3,3,0,0.0,3
+75,Arquitectura y Urbanismo,Taller Arquitectónico - Básico I,4,2,4,0.66666667,1
+76,Arquitectura y Urbanismo,Representación Arquitectónica I,3,2,2,0.5,4
+77,Arquitectura y Urbanismo,Matemática,3,2,2,0.5,4
+78,Arquitectura y Urbanismo,Capacidades Comunicativas I,3,2,2,0.5,4
+79,Arquitectura y Urbanismo,Gestión para el aprendizaje y la Investigación,2,1,2,0.66666667,2
+80,Arquitectura y Urbanismo,Herramientas virtuales para el aprendizaje,2,1,2,0.66666667,2
+81,Arquitectura y Urbanismo,Formación Cristiana I,2,2,0,0.0,3
+83,Arquitectura y Urbanismo,Taller de Proyectos Arquitectónicos III,5,2,6,0.75,5
+84,Arquitectura y Urbanismo,Representación Arquitectónica III,3,2,2,0.5,4
+87,Arquitectura y Urbanismo,Investigación I,3,2,2,0.5,4
+88,Arquitectura y Urbanismo,"Historia, Teoría y Crítica de la Arquitectura I",3,2,2,0.5,4
+89,Arquitectura y Urbanismo,Formación Cristiana III,2,2,0,0.0,3
+94,Arquitectura y Urbanismo,Sostenibilidad Territorial y Urbana,3,2,2,0.5,4
+95,Arquitectura y Urbanismo,"Historia, Teoría y Crítica de la Arquitectura Peruana",3,2,2,0.5,4
+97,Arquitectura y Urbanismo,Formación Cristiana V,2,2,0,0.0,3
+99,Arquitectura y Urbanismo,Investigación II,3,2,2,0.5,4
+100,Arquitectura y Urbanismo,Taller de Proyectos Arquitectónicos VII,6,2,8,0.8,5
+101,Arquitectura y Urbanismo,Instalaciones en Edificaciones,3,2,2,0.5,4
+102,Arquitectura y Urbanismo,Innovación Tecnológica en la Arquitectura I,3,3,0,0.0,3
+103,Arquitectura y Urbanismo,Proyecto Urbano Territorial,3,2,2,0.5,4
+104,Arquitectura y Urbanismo,Formación Cristiana VII,2,2,0,0.0,3
+105,Arquitectura y Urbanismo,Electivo I,3,3,0,0.0,3
+106,Arquitectura y Urbanismo,Investigación IV,4,3,2,0.4,1
+107,Arquitectura y Urbanismo,Proyecto de Fin de Carrera I,6,2,8,0.8,5
+108,Arquitectura y Urbanismo,Gerencia y Gestión de Proyectos BIM I,3,2,2,0.5,4
+109,Arquitectura y Urbanismo,Ejercicio Profesional I,3,3,0,0.0,3
+110,Arquitectura y Urbanismo,Formación Cristiana IX,2,2,0,0.0,3
+111,Arquitectura y Urbanismo,Taller Arquitectónico - Básico II,4,2,4,0.66666667,1
+112,Arquitectura y Urbanismo,Representación Arquitectónica II,3,2,2,0.5,4
+115,Arquitectura y Urbanismo,Capacidades Comunicativas II,3,2,2,0.5,4
+117,Arquitectura y Urbanismo,Formación Cristiana II,2,2,0,0.0,3
+120,Arquitectura y Urbanismo,Formación Cristiana IV,2,2,0,0.0,3
+121,Arquitectura y Urbanismo,"Territorio, Paisaje y Ciudad",3,2,2,0.5,4
+122,Arquitectura y Urbanismo,"Historia, Teoría y Crítica de la Arquitectura II",3,2,2,0.5,4
+123,Arquitectura y Urbanismo,Representación Arquitectónica IV,3,2,2,0.5,4
+126,Arquitectura y Urbanismo,Taller de Proyectos Arquitectónicos IV,5,2,6,0.75,5
+127,Arquitectura y Urbanismo,Formación Cristiana VI,2,2,0,0.0,3
+129,Arquitectura y Urbanismo,Taller de Proyectos Arquitectónicos VI,5,2,6,0.75,5
+130,Arquitectura y Urbanismo,Urbanismo y Sociedad,3,2,2,0.5,4
+134,Arquitectura y Urbanismo,Estadística Descriptiva e Inferencial,3,2,2,0.5,4
+135,Arquitectura y Urbanismo,Formación Cristiana VIII,2,2,0,0.0,3
+136,Arquitectura y Urbanismo,Taller de Proyectos Arquitectónicos VIII,6,2,8,0.8,5
+137,Arquitectura y Urbanismo,Impacto Ambiental de la Arquitectura,3,3,0,0.0,3
+139,Arquitectura y Urbanismo,Innovación Tecnológica en la Arquitectura II,3,2,2,0.5,4
+140,Arquitectura y Urbanismo,Investigación III,3,2,2,0.5,4
+141,Arquitectura y Urbanismo,Electivo II,3,3,0,0.0,3
+142,Arquitectura y Urbanismo,Formación Cristiana X,2,2,0,0.0,3
+143,Arquitectura y Urbanismo,Investigación V,4,3,2,0.4,1
+144,Arquitectura y Urbanismo,Ejercicio Profesional II,3,3,0,0.0,3
+145,Arquitectura y Urbanismo,Proyecto de Fin de Carrera II,6,2,8,0.8,5
+146,Arquitectura y Urbanismo,Gerencia y Gestión de Proyectos BIM II,3,2,2,0.5,4
+147,Arquitectura y Urbanismo,Taller de Proyectos Arquitectónicos I,4,2,4,0.66666667,1
+149,Arquitectura y Urbanismo,Fundamentos de la Matematica,2,1,2,0.66666667,2
+154,Arquitectura y Urbanismo,Salud y Cultura Física I,2,0,4,1.0,2
+183,Arquitectura y Urbanismo,Taller de Proyectos Arquitectónicos II,4,2,4,0.66666667,1
+190,Arquitectura y Urbanismo,Salud y Cultura Física II,2,0,4,1.0,2
+248,Arquitectura y Urbanismo,Proyecto Urbano,3,2,2,0.5,4
+292,Arquitectura y Urbanismo,Comunicación Oral y Escrita,4,3,2,0.4,1
+293,Arquitectura y Urbanismo,Fundamentos de Matemática,3,2,2,0.5,4
+294,Arquitectura y Urbanismo,Desarrollo Personal I,2,1,2,0.66666667,2
+295,Arquitectura y Urbanismo,Geometría Descriptiva I,2,1,2,0.66666667,2
+296,Arquitectura y Urbanismo,Taller de Proyectos I,5,2,6,0.75,5
+299,Arquitectura y Urbanismo,Talleres para la Vida,1,0,2,1.0,2
+303,Arquitectura y Urbanismo,Taller de Proyectos III,6,2,8,0.8,5
+304,Arquitectura y Urbanismo,Taller de Investigación en Arquitectura,3,2,2,0.5,4
+308,Arquitectura y Urbanismo,Taller de Proyectos V,6,2,8,0.8,5
+313,Arquitectura y Urbanismo,Taller de Proyectos VII,6,2,8,0.8,5
+314,Arquitectura y Urbanismo,Innovación Tecnológica en la Arquitectura I,3,2,2,0.5,4
+320,Arquitectura y Urbanismo,Tesis I,4,3,2,0.4,1
+321,Arquitectura y Urbanismo,Proyecto de Fin de Carrera I,8,3,10,0.76923077,5
+322,Arquitectura y Urbanismo,Paisajismo,3,2,2,0.5,4
+323,Arquitectura y Urbanismo,Medios de Representación Arquitectónica Avanzada I,2,1,2,0.66666667,2
+324,Arquitectura y Urbanismo,Electivo II,3,2,2,0.5,4
+327,Arquitectura y Urbanismo,Desarrollo Personal II,1,0,2,1.0,2
+328,Arquitectura y Urbanismo,Cálculo Diferencial e Integral,4,3,2,0.4,1
+329,Arquitectura y Urbanismo,Geometría Descriptiva II,2,1,2,0.66666667,2
+330,Arquitectura y Urbanismo,Taller de Proyectos II,6,2,8,0.8,5
+334,Arquitectura y Urbanismo,Taller de Proyectos IV,6,2,8,0.8,5
+341,Arquitectura y Urbanismo,Taller de Proyectos VI,6,2,8,0.8,5
+347,Arquitectura y Urbanismo,Estadística Aplicada a la Investigación,3,2,2,0.5,4
+348,Arquitectura y Urbanismo,Taller de Proyectos VIII,6,2,8,0.8,5
+351,Arquitectura y Urbanismo,Instalaciones en Edificaciones,2,1,2,0.66666667,2
+352,Arquitectura y Urbanismo,Electivo I,3,2,2,0.5,4
+354,Arquitectura y Urbanismo,Tesis II,4,3,2,0.4,1
+355,Arquitectura y Urbanismo,Proyecto de Fin de Carrera II,8,3,10,0.76923077,5
+356,Arquitectura y Urbanismo,Taller de Tecnología Constructiva,3,2,2,0.5,4
+357,Arquitectura y Urbanismo,Medios de Representación Arquitectónica Avanzada II,2,1,2,0.66666667,2
+492,Ingeniería Ambiental,Biología,3,2,2,0.5,4
+493,Ingeniería Ambiental,Capacidades Comunicativas I,2,1,2,0.66666667,2
+494,Ingeniería Ambiental,Formación y Desarrollo Integral I,2,2,0,0.0,3
+495,Ingeniería Ambiental,Informática,2,1,2,0.66666667,2
+496,Ingeniería Ambiental,Introducción a la Ingeniería Ambiental,3,3,0,0.0,3
+497,Ingeniería Ambiental,Fundamentos de la Matematica,3,2,2,0.5,4
+498,Ingeniería Ambiental,Salud y Cultura Física I,3,2,2,0.5,4
+499,Ingeniería Ambiental,Técnicas de Estudio e Investigación,2,1,2,0.66666667,2
+500,Ingeniería Ambiental,Cálculo II,3,2,2,0.5,4
+501,Ingeniería Ambiental,Ecología,3,2,2,0.5,4
+502,Ingeniería Ambiental,Educación para la Vida I,1,0,2,1.0,2
+503,Ingeniería Ambiental,Formación y Desarrollo Integral III,2,2,0,0.0,3
+504,Ingeniería Ambiental,Identificación de Riesgos Ambientales y Química Ambiental,3,2,2,0.5,4
+505,Ingeniería Ambiental,Introducción a la Filosofía,2,2,0,0.0,3
+506,Ingeniería Ambiental,Química Orgánica y Bioquímica,4,3,2,0.4,1
+507,Ingeniería Ambiental,Sistemas de Información Geográfica,3,2,2,0.5,4
+508,Ingeniería Ambiental,Balance de Materia y Energía,3,2,2,0.5,4
+509,Ingeniería Ambiental,Educación para la Vida III,1,0,2,1.0,2
+510,Ingeniería Ambiental,Estadística General,3,2,2,0.5,4
+511,Ingeniería Ambiental,Formación y Desarrollo Integral V,2,2,0,0.0,3
+512,Ingeniería Ambiental,Mecánica de Fluidos e Hidráulica,4,3,2,0.4,1
+513,Ingeniería Ambiental,Meteorología y Climatología,3,2,2,0.5,4
+514,Ingeniería Ambiental,Monitoreo y Análisis de Muestras Ambientales II,3,2,2,0.5,4
+515,Ingeniería Ambiental,Seguridad y Salud en el Trabajo I,3,2,2,0.5,4
+516,Ingeniería Ambiental,Administración de Programas de Higiene y Seguridad Industrial,3,2,2,0.5,4
+517,Ingeniería Ambiental,Diseño Automatizado en Ingeniería Ambiental,3,2,2,0.5,4
+518,Ingeniería Ambiental,Electivo I,3,2,2,0.5,4
+519,Ingeniería Ambiental,Epidemiología y Toxicología Ocupaciónal y Ambiental,3,2,2,0.5,4
+520,Ingeniería Ambiental,Evaluación y Control de la Contaminación Ambiental,3,3,0,0.0,3
+521,Ingeniería Ambiental,Formación y Desarrollo Integral VII,2,2,0,0.0,3
+522,Ingeniería Ambiental,Hidrología y Manejo de Cuencas,3,2,2,0.5,4
+523,Ingeniería Ambiental,Procesos Unitarios en Tratamiento de Aguas,3,2,2,0.5,4
+524,Ingeniería Ambiental,Electivo III,3,2,2,0.5,4
+525,Ingeniería Ambiental,Evaluación y Control de Emisiones Atmosféricas,3,2,2,0.5,4
+526,Ingeniería Ambiental,Formación y Desarrollo Integral IX,2,2,0,0.0,3
+527,Ingeniería Ambiental,Modelamiento y Simulación Ambiental,2,1,2,0.66666667,2
+528,Ingeniería Ambiental,Sistemas Integrados de Gestión,3,2,2,0.5,4
+529,Ingeniería Ambiental,Tesis II,4,2,4,0.66666667,1
+530,Ingeniería Ambiental,Tratamiento de Aguas para Consumo Humano,3,2,2,0.5,4
+531,Ingeniería Ambiental,Cálculo I,3,2,2,0.5,4
+532,Ingeniería Ambiental,Capacidades Comunicativas II,2,1,2,0.66666667,2
+533,Ingeniería Ambiental,Física,3,2,2,0.5,4
+534,Ingeniería Ambiental,Formación y Desarrollo Integral II,2,2,0,0.0,3
+535,Ingeniería Ambiental,Geología,3,2,2,0.5,4
+536,Ingeniería Ambiental,Liderazgo y Desarrollo Personal,2,2,0,0.0,3
+537,Ingeniería Ambiental,Química General e Inorgánica,4,3,2,0.4,1
+538,Ingeniería Ambiental,Salud y Cultura Física II,3,2,2,0.5,4
+539,Ingeniería Ambiental,Cálculo III,3,2,2,0.5,4
+540,Ingeniería Ambiental,Ecología Aplicada,3,2,2,0.5,4
+541,Ingeniería Ambiental,Educación para la Vida II,1,0,2,1.0,2
+542,Ingeniería Ambiental,Físico Química y Termodinámica,4,3,2,0.4,1
+543,Ingeniería Ambiental,Formación y Desarrollo Integral IV,2,2,0,0.0,3
+544,Ingeniería Ambiental,Microbiología Ambiental,3,2,2,0.5,4
+545,Ingeniería Ambiental,Monitoreo y Análisis de Muestras Ambientales I,3,2,2,0.5,4
+546,Ingeniería Ambiental,Procesos Industriales,3,2,2,0.5,4
+547,Ingeniería Ambiental,Edafología y Agroecología,3,2,2,0.5,4
+548,Ingeniería Ambiental,Educación para la Vida IV,1,0,2,1.0,2
+549,Ingeniería Ambiental,Formación y Desarrollo Integral VI,2,2,0,0.0,3
+550,Ingeniería Ambiental,Legislación Ambiental y Ocupaciónal,3,3,0,0.0,3
+551,Ingeniería Ambiental,Métodos Estadísticos para la Investigación,3,2,2,0.5,4
+552,Ingeniería Ambiental,Operaciónes Unitarias en Ingeniería Ambiental,4,3,2,0.4,1
+553,Ingeniería Ambiental,Saneamiento Ambiental,3,2,2,0.5,4
+554,Ingeniería Ambiental,Seguridad y Salud en el Trabajo II,3,2,2,0.5,4
+555,Ingeniería Ambiental,Aprovechamiento y Abastecimiento de Aguas,3,2,2,0.5,4
+556,Ingeniería Ambiental,Auditoría Ambiental,3,2,2,0.5,4
+557,Ingeniería Ambiental,Electivo II,3,2,2,0.5,4
+558,Ingeniería Ambiental,Formación y Desarrollo Integral VIII,2,2,0,0.0,3
+559,Ingeniería Ambiental,Hidrogeología y Tratamiento de Suelos,3,2,2,0.5,4
+560,Ingeniería Ambiental,Ingeniería y Gestión de Residuos,3,2,2,0.5,4
+561,Ingeniería Ambiental,Manejo y Mitigación de Riesgos Ambientales,3,2,2,0.5,4
+562,Ingeniería Ambiental,Tesis I,4,2,4,0.66666667,1
+563,Ingeniería Ambiental,Evaluación del Impacto Ambiental,4,2,4,0.66666667,1
+564,Ingeniería Ambiental,Formación y Desarrollo Integral X,2,2,0,0.0,3
+565,Ingeniería Ambiental,Formulación y Evaluación de Proyectos Ambientales,3,2,2,0.5,4
+566,Ingeniería Ambiental,Gestión empresarial en Ingeniería Ambiental,3,2,2,0.5,4
+567,Ingeniería Ambiental,Tesis III,4,2,4,0.66666667,1
+568,Ingeniería Ambiental,Tratamiento de Aguas Residuales,3,2,2,0.5,4
+569,Ingeniería Ambiental,Gestión para el aprendizaje y la Investigación,2,1,2,0.66666667,2
+570,Ingeniería Ambiental,Formación Cristiana I,2,2,0,0.0,3
+571,Ingeniería Ambiental,Matemática,3,2,2,0.5,4
+572,Ingeniería Ambiental,Herramientas virtuales para el aprendizaje,2,1,2,0.66666667,2
+576,Ingeniería Ambiental,Capacidades Comunicativas I,3,2,2,0.5,4
+578,Ingeniería Ambiental,Formación Cristiana III,2,2,0,0.0,3
+582,Ingeniería Ambiental,Investigación I,3,2,2,0.5,4
+583,Ingeniería Ambiental,Edafología y Manejo de Suelos,3,2,2,0.5,4
+587,Ingeniería Ambiental,Formación Cristiana V,2,2,0,0.0,3
+588,Ingeniería Ambiental,Métodos Estadístico para la Investigación,3,2,2,0.5,4
+590,Ingeniería Ambiental,Investigación II,3,2,2,0.5,4
+592,Ingeniería Ambiental,Monitoreos y Análisis de Muestras Ambientales I,3,2,2,0.5,4
+594,Ingeniería Ambiental,Legislación y Fiscalización Ambiental,3,2,2,0.5,4
+596,Ingeniería Ambiental,Formación Cristiana VII,2,2,0,0.0,3
+597,Ingeniería Ambiental,Investigación III,3,2,2,0.5,4
+598,Ingeniería Ambiental,Evaluación de Riesgos Ambientales,3,2,2,0.5,4
+599,Ingeniería Ambiental,Gestión de la Prevención en Actividades Industriales y Minas,2,2,0,0.0,3
+601,Ingeniería Ambiental,Economía Ambiental,3,3,0,0.0,3
+602,Ingeniería Ambiental,Administración y Consultoría Ambiental,3,2,2,0.5,4
+603,Ingeniería Ambiental,Sistemas Integrados de Gestión,3,3,0,0.0,3
+604,Ingeniería Ambiental,Formación Cristiana IX,2,2,0,0.0,3
+605,Ingeniería Ambiental,Ingeniería y Gestión de Residuos no Municipal,3,2,2,0.5,4
+607,Ingeniería Ambiental,Electivo I,3,3,0,0.0,3
+610,Ingeniería Ambiental,Química General e Inorgánica,3,2,2,0.5,4
+611,Ingeniería Ambiental,Capacidades Comunicativas II,3,2,2,0.5,4
+612,Ingeniería Ambiental,Formación Cristiana II,2,2,0,0.0,3
+617,Ingeniería Ambiental,Química Ambiental,3,2,2,0.5,4
+621,Ingeniería Ambiental,Formación Cristiana IV,2,2,0,0.0,3
+623,Ingeniería Ambiental,Procesos Industrial,3,2,2,0.5,4
+624,Ingeniería Ambiental,Sistemas de Información geográfico,3,2,2,0.5,4
+626,Ingeniería Ambiental,Formación Cristiana VI,2,2,0,0.0,3
+630,Ingeniería Ambiental,Epidemiología y Toxicología Ocupacional y Ambiental,3,2,2,0.5,4
+631,Ingeniería Ambiental,Saneamiento Ambiental,4,3,2,0.4,1
+633,Ingeniería Ambiental,Ingeniería y Gestión de Residuos Municipales,3,2,2,0.5,4
+635,Ingeniería Ambiental,Investigación IV,3,2,2,0.5,4
+636,Ingeniería Ambiental,Aprovechamiento y Abastecimiento de Aguas,4,3,2,0.4,1
+638,Ingeniería Ambiental,Formación Cristiana VIII,2,2,0,0.0,3
+639,Ingeniería Ambiental,Formulación y Evaluación de Proyectos de Inversión,3,2,2,0.5,4
+640,Ingeniería Ambiental,Modelamiento y Simulación Ambiental,4,2,4,0.66666667,1
+642,Ingeniería Ambiental,Formación Cristiana X,2,2,0,0.0,3
+644,Ingeniería Ambiental,Investigación V,3,2,2,0.5,4
+645,Ingeniería Ambiental,Electivo II,3,3,0,0.0,3
+649,Ingeniería Ambiental,Fundamentos de Matemática,4,3,2,0.4,1
+652,Ingeniería Ambiental,Biología,2,0,4,1.0,2
+653,Ingeniería Ambiental,Salud y Cultura Física I,2,0,4,1.0,2
+678,Ingeniería Ambiental,Economía Ambiental,4,3,2,0.4,1
+692,Ingeniería Ambiental,Salud y Cultura Física II,2,0,4,1.0,2
+716,Ingeniería Ambiental,Formulación y Evaluación de Proyectos,3,2,2,0.5,4
+719,Ingeniería Ambiental,Evaluación de Impacto Ambiental,4,2,4,0.66666667,1
+802,Ingeniería Ambiental,Comunicación Oral y Escrita,4,3,2,0.4,1
+803,Ingeniería Ambiental,Fundamentos de Matemática,3,2,2,0.5,4
+804,Ingeniería Ambiental,Desarrollo Personal I,2,1,2,0.66666667,2
+805,Ingeniería Ambiental,Introducción a la Ingeniería Ambiental,4,4,0,0.0,3
+806,Ingeniería Ambiental,Biología,4,3,2,0.4,1
+808,Ingeniería Ambiental,Talleres para la Vida II,1,0,2,1.0,2
+809,Ingeniería Ambiental,Geología,3,3,0,0.0,3
+811,Ingeniería Ambiental,Cálculo II,4,3,2,0.4,1
+812,Ingeniería Ambiental,Química Ambiental,3,3,0,0.0,3
+824,Ingeniería Ambiental,Estadística Aplicada a la Investigación,3,2,2,0.5,4
+828,Ingeniería Ambiental,Ingeniería y Gestión de Residuos,4,2,4,0.66666667,1
+831,Ingeniería Ambiental,Economía Ambiental,3,2,2,0.5,4
+838,Ingeniería Ambiental,Talleres para la Vida I,1,0,2,1.0,2
+839,Ingeniería Ambiental,Tecnologías para el aprendizaje,2,1,2,0.66666667,2
+840,Ingeniería Ambiental,Desarrollo Personal II,2,0,4,1.0,2
+841,Ingeniería Ambiental,Cálculo I,4,3,2,0.4,1
+842,Ingeniería Ambiental,Química General e Inorgánica,3,3,0,0.0,3
+843,Ingeniería Ambiental,Física,4,3,2,0.4,1
+846,Ingeniería Ambiental,Fisicoquímica y Termodinámica,4,3,2,0.4,1
+850,Ingeniería Ambiental,Cálculo III,4,3,2,0.4,1
+855,Ingeniería Ambiental,Proyecto Integrador,4,2,4,0.66666667,1
+858,Ingeniería Ambiental,1/2 Formación Cristiana VIII,2,2,0,0.0,3
+862,Ingeniería Ambiental,Gestión de la Prevención en Actividades Industriales y Mineras,3,2,2,0.5,4
+870,Ingeniería Ambiental,Proyecto Integrador de Fin de Carrera,4,2,4,0.66666667,1
+936,Ingeniería Ambiental,Investigación II 1/2,3,2,2,0.5,4
+1000,Ingeniería Ambiental,1/2 Aprovechamiento y Abastecimiento de Aguas,3,2,2,0.5,4
+1159,Ingeniería Civil,Química General,3,3,0,0.0,3
+1160,Ingeniería Civil,Álgebra Lineal,4,3,2,0.4,1
+1161,Ingeniería Civil,Capacidades Comunicativas I,2,1,2,0.66666667,2
+1162,Ingeniería Civil,Formación y Desarrollo Integral I,2,2,0,0.0,3
+1163,Ingeniería Civil,Introducción a la Ingeniería Civil,3,3,0,0.0,3
+1164,Ingeniería Civil,Fundamentos de la Matematica,3,2,2,0.5,4
+1165,Ingeniería Civil,Salud y Cultura Física I,3,2,2,0.5,4
+1166,Ingeniería Civil,Técnicas de Estudio e Investigación,2,1,2,0.66666667,2
+1167,Ingeniería Civil,Cálculo II,4,3,2,0.4,1
+1168,Ingeniería Civil,Educación para la Vida I,1,0,2,1.0,2
+1169,Ingeniería Civil,Estadística y Probabilidades,3,2,2,0.5,4
+1170,Ingeniería Civil,Estática,4,3,2,0.4,1
+1171,Ingeniería Civil,Formación y Desarrollo Integral III,2,2,0,0.0,3
+1172,Ingeniería Civil,Geología Aplicada,4,3,2,0.4,1
+1173,Ingeniería Civil,Topografía I,4,3,2,0.4,1
+1174,Ingeniería Civil,Diseño Vial,4,3,2,0.4,1
+1175,Ingeniería Civil,Educación para la Vida III,1,0,2,1.0,2
+1176,Ingeniería Civil,Formación y Desarrollo Integral V,2,2,0,0.0,3
+1177,Ingeniería Civil,Mecánica de Fluidos,4,3,2,0.4,1
+1178,Ingeniería Civil,Mecánica de Suelos I,4,3,2,0.4,1
+1179,Ingeniería Civil,Métodos Numéricos y Programación,3,2,2,0.5,4
+1180,Ingeniería Civil,Resistencia de Materiales I,4,3,2,0.4,1
+1181,Ingeniería Civil,Abastecimiento de Agua y Alcantarillado,4,3,2,0.4,1
+1182,Ingeniería Civil,Análisis Estructural,4,3,2,0.4,1
+1183,Ingeniería Civil,Construcción,4,3,2,0.4,1
+1184,Ingeniería Civil,Formación y Desarrollo Integral VII,2,2,0,0.0,3
+1185,Ingeniería Civil,Formulación y Evaluación de Proyectos,4,4,0,0.0,3
+1186,Ingeniería Civil,Hidrología,4,4,0,0.0,3
+1187,Ingeniería Civil,Cimentaciones,4,3,2,0.4,1
+1188,Ingeniería Civil,Concreto Armado II,4,3,2,0.4,1
+1189,Ingeniería Civil,Electivo I,4,3,2,0.4,1
+1190,Ingeniería Civil,Formación y Desarrollo Integral IX,2,2,0,0.0,3
+1191,Ingeniería Civil,Ingeniería Sismorresistente,4,4,0,0.0,3
+1192,Ingeniería Civil,Tesis I,4,3,2,0.4,1
+1193,Ingeniería Civil,Cálculo I,4,3,2,0.4,1
+1194,Ingeniería Civil,Capacidades Comunicativas II,2,1,2,0.66666667,2
+1195,Ingeniería Civil,Dibujo en Ingeniería,2,3,2,0.4,4
+1196,Ingeniería Civil,Física,4,3,2,0.4,1
+1197,Ingeniería Civil,Formación y Desarrollo Integral II,2,2,0,0.0,3
+1198,Ingeniería Civil,Informática,2,1,2,0.66666667,2
+1199,Ingeniería Civil,Liderazgo y Desarrollo Personal,2,2,0,0.0,3
+1200,Ingeniería Civil,Salud y Cultura Física II,3,2,2,0.5,4
+1201,Ingeniería Civil,Cálculo III,4,3,2,0.4,1
+1202,Ingeniería Civil,Dinámica,4,3,2,0.4,1
+1203,Ingeniería Civil,Educación para la Vida II,1,0,2,1.0,2
+1204,Ingeniería Civil,Formación y Desarrollo Integral IV,2,2,0,0.0,3
+1205,Ingeniería Civil,Introducción a la Filosofía,2,2,0,0.0,3
+1206,Ingeniería Civil,Metodología para la Investigación,2,2,0,0.0,3
+1207,Ingeniería Civil,Tecnología de los Materiales,4,3,2,0.4,1
+1208,Ingeniería Civil,Topografía II,4,3,2,0.4,1
+1209,Ingeniería Civil,Diseño Arquitectónico y Planeamiento Urbano,3,2,2,0.5,4
+1210,Ingeniería Civil,Educación para la Vida IV,1,0,2,1.0,2
+1211,Ingeniería Civil,Formación y Desarrollo Integral VI,2,2,0,0.0,3
+1212,Ingeniería Civil,Hidráulica,4,3,2,0.4,1
+1213,Ingeniería Civil,Mecánica de Suelos II,4,3,2,0.4,1
+1214,Ingeniería Civil,Resistencia de Materiales II,4,3,2,0.4,1
+1215,Ingeniería Civil,Tecnología del Concreto,4,3,2,0.4,1
+1216,Ingeniería Civil,Concreto Armado I,4,3,2,0.4,1
+1217,Ingeniería Civil,Formación y Desarrollo Integral VIII,2,2,0,0.0,3
+1218,Ingeniería Civil,Instalaciónes en Edificaciónes,4,3,2,0.4,1
+1219,Ingeniería Civil,Irrigaciónes,4,3,2,0.4,1
+1220,Ingeniería Civil,Pavimentos,4,3,2,0.4,1
+1221,Ingeniería Civil,Presupuesto y Programación de Obras,4,3,2,0.4,1
+1222,Ingeniería Civil,Electivo II,3,2,2,0.5,4
+1223,Ingeniería Civil,Estructuras Hidráulicas,4,4,0,0.0,3
+1224,Ingeniería Civil,Formación y Desarrollo Integral X,2,2,0,0.0,3
+1225,Ingeniería Civil,Gerencia de la Construcción,3,3,0,0.0,3
+1226,Ingeniería Civil,Legislación en Ingeniería Civil,3,3,0,0.0,3
+1227,Ingeniería Civil,Puentes y Obras de Arte,4,3,2,0.4,1
+1228,Ingeniería Civil,Tesis II,3,1,4,0.8,4
+1229,Ingeniería Civil,Introducción a la Ingeniería Civil,3,2,2,0.5,4
+1230,Ingeniería Civil,Fundamentos del Cálculo,4,3,2,0.4,1
+1231,Ingeniería Civil,Álgebra Matricial,4,3,2,0.4,1
+1233,Ingeniería Civil,Gestión para el aprendizaje y la Investigación,2,1,2,0.66666667,2
+1234,Ingeniería Civil,Herramientas virtuales para el aprendizaje,1,0,2,1.0,2
+1235,Ingeniería Civil,Formación Cristiana I,2,2,0,0.0,3
+1236,Ingeniería Civil,Dibujo en Ingeniería I,2,1,2,0.66666667,2
+1238,Ingeniería Civil,Formación Cristiana III,2,2,0,0.0,3
+1240,Ingeniería Civil,Investigación I,2,1,2,0.66666667,2
+1242,Ingeniería Civil,Geología,3,2,2,0.5,4
+1244,Ingeniería Civil,Física II,3,2,2,0.5,4
+1246,Ingeniería Civil,Formación Cristiana V,2,2,0,0.0,3
+1248,Ingeniería Civil,Mecánica de Materiales I,3,2,2,0.5,4
+1251,Ingeniería Civil,Tecnología del Concreto,3,2,2,0.5,4
+1252,Ingeniería Civil,Análisis Numérico,3,2,2,0.5,4
+1253,Ingeniería Civil,Investigación II,2,1,2,0.66666667,2
+1254,Ingeniería Civil,Formación Cristiana VII,2,2,0,0.0,3
+1255,Ingeniería Civil,Tecnología de la construcción II,4,3,2,0.4,1
+1257,Ingeniería Civil,Diseño Arquitectónico,3,2,2,0.5,4
+1258,Ingeniería Civil,Diseño Vial II,4,3,2,0.4,1
+1259,Ingeniería Civil,Hidrología,3,2,2,0.5,4
+1260,Ingeniería Civil,Investigación III,2,1,2,0.66666667,2
+1261,Ingeniería Civil,Formación Cristiana IX,2,2,0,0.0,3
+1263,Ingeniería Civil,Obras Hidráulicas,4,3,2,0.4,1
+1264,Ingeniería Civil,Instalaciones en Edificaciones,3,2,2,0.5,4
+1265,Ingeniería Civil,Organización de Empresas y Emprendedorismo,3,2,2,0.5,4
+1267,Ingeniería Civil,Investigación IV,3,2,2,0.5,4
+1268,Ingeniería Civil,Formación Cristiana II,2,2,0,0.0,3
+1271,Ingeniería Civil,Educación Ambiental y Desarrollo Sostenible,2,2,0,0.0,3
+1274,Ingeniería Civil,Dibujo en Ingeniería II,2,1,2,0.66666667,2
+1275,Ingeniería Civil,Física I,3,2,2,0.5,4
+1276,Ingeniería Civil,Química General,3,2,2,0.5,4
+1277,Ingeniería Civil,Formación Cristiana IV,2,2,0,0.0,3
+1282,Ingeniería Civil,Tecnología de los Materiales,3,2,2,0.5,4
+1284,Ingeniería Civil,Formación Cristiana VI,2,2,0,0.0,3
+1286,Ingeniería Civil,Tecnología de la Construcción I,4,3,2,0.4,1
+1287,Ingeniería Civil,Mecánica de Materiales II,3,2,2,0.5,4
+1290,Ingeniería Civil,Diseño Vial I,4,3,2,0.4,1
+1291,Ingeniería Civil,Formación Cristiana VIII,2,2,0,0.0,3
+1292,Ingeniería Civil,Presupuesto y Programación de Obras,3,2,2,0.5,4
+1294,Ingeniería Civil,Agua Potable y Saneamiento,4,3,2,0.4,1
+1295,Ingeniería Civil,Pavimentos,3,2,2,0.5,4
+1296,Ingeniería Civil,Cimentaciones,3,2,2,0.5,4
+1297,Ingeniería Civil,Electivo I,3,2,2,0.5,4
+1298,Ingeniería Civil,Formación Cristiana X,2,2,0,0.0,3
+1299,Ingeniería Civil,Ingeniería Sismorresistente,4,3,2,0.4,1
+1300,Ingeniería Civil,Gerencia y Productividad de Proyectos de Ingeniería Civil,3,3,0,0.0,3
+1301,Ingeniería Civil,Modelación de Edificaciones,4,3,2,0.4,1
+1302,Ingeniería Civil,Proyecto Integrador,3,2,2,0.5,4
+1303,Ingeniería Civil,Electivo III,3,2,2,0.5,4
+1304,Ingeniería Civil,Investigación V,3,2,2,0.5,4
+1307,Ingeniería Civil,Fundamentos de Matemática,4,3,2,0.4,1
+1310,Ingeniería Civil,Salud y Cultura Física I,2,0,4,1.0,2
+1312,Ingeniería Civil,Capacidades Comunicativas I,3,2,2,0.5,4
+1347,Ingeniería Civil,Capacidades Comunicativas II,3,2,2,0.5,4
+1348,Ingeniería Civil,Herramientas Virtuales para el Aprendizaje,2,1,2,0.66666667,2
+1349,Ingeniería Civil,Salud y Cultura Física II,2,0,4,1.0,2
+1456,Ingeniería Civil,Comunicación Oral y Escrita,4,3,2,0.4,1
+1457,Ingeniería Civil,Fundamentos de Matemática,3,2,2,0.5,4
+1458,Ingeniería Civil,Desarrollo Personal I,2,1,2,0.66666667,2
+1460,Ingeniería Civil,Dibujo en Ingeniería I,3,2,2,0.5,4
+1464,Ingeniería Civil,Talleres para la Vida II,1,0,2,1.0,2
+1468,Ingeniería Civil,Topografía,6,4,4,0.5,5
+1471,Ingeniería Civil,Mecánica de Materiales,5,3,4,0.57142857,1
+1476,Ingeniería Civil,Investigación I,3,2,2,0.5,4
+1477,Ingeniería Civil,Ingeniería de Transportes,4,3,2,0.4,1
+1485,Ingeniería Civil,Concreto Armado II,3,2,2,0.5,4
+1487,Ingeniería Civil,Agua Potable y Saneamiento,3,2,2,0.5,4
+1489,Ingeniería Civil,Tecnologías para el aprendizaje,2,1,2,0.66666667,2
+1490,Ingeniería Civil,Desarrollo Personal II,2,0,4,1.0,2
+1491,Ingeniería Civil,Talleres para la Vida I,1,0,2,1.0,2
+1493,Ingeniería Civil,Física I,4,3,2,0.4,1
+1495,Ingeniería Civil,Dibujo en Ingeniería II,4,3,2,0.4,1
+1497,Ingeniería Civil,Educación Ambiental y Desarrollo Sostenible,1,0,2,1.0,2
+1504,Ingeniería Civil,Tecnología de la Construcción,4,3,2,0.4,1
+1506,Ingeniería Civil,Mecánica de Suelos,6,4,4,0.5,5
+1509,Ingeniería Civil,Estadística Aplicada a la Investigación,3,2,2,0.5,4
+1510,Ingeniería Civil,Concreto Armado I,3,2,2,0.5,4
+1512,Ingeniería Civil,Instalaciones en Edificaciones,4,3,2,0.4,1
+1514,Ingeniería Civil,Investigación II,3,2,2,0.5,4
+1516,Ingeniería Civil,Gerencia de Proyectos con Estandares PMI y PMBOK,3,3,0,0.0,3
+1517,Ingeniería Civil,Modelación de Edificaciones,3,2,2,0.5,4
+1518,Ingeniería Civil,Gestión de Riesgo de Desastres,3,2,2,0.5,4
+1519,Ingeniería Civil,Proyecto Integrador de Fin de Carrera,4,2,4,0.66666667,1
+1653,Ingeniería De Industrias Alimentarias,Capacidades Comunicativas I,2,1,2,0.66666667,2
+1654,Ingeniería De Industrias Alimentarias,Formación y Desarrollo Integral I,2,2,0,0.0,3
+1655,Ingeniería De Industrias Alimentarias,Informática,2,1,2,0.66666667,2
+1656,Ingeniería De Industrias Alimentarias,Introducción a la Filosofía,2,2,0,0.0,3
+1657,Ingeniería De Industrias Alimentarias,Fundamentos de la Matematica,3,2,2,0.5,4
+1658,Ingeniería De Industrias Alimentarias,Química General e Inorgánica,4,3,2,0.4,1
+1659,Ingeniería De Industrias Alimentarias,Salud y Cultura Física I,3,2,2,0.5,4
+1660,Ingeniería De Industrias Alimentarias,Técnicas de Estudio e Investigación,2,1,2,0.66666667,2
+1661,Ingeniería De Industrias Alimentarias,Álgebra Superior,2,1,2,0.66666667,2
+1662,Ingeniería De Industrias Alimentarias,Análisis de Alimentos I,4,3,2,0.4,1
+1663,Ingeniería De Industrias Alimentarias,Cálculo II,4,3,2,0.4,1
+1664,Ingeniería De Industrias Alimentarias,Educación Ambiental y Desarrollo Sostenible,2,2,0,0.0,3
+1665,Ingeniería De Industrias Alimentarias,Educación para la Vida I,1,0,2,1.0,2
+1666,Ingeniería De Industrias Alimentarias,Física General,3,2,2,0.5,4
+1667,Ingeniería De Industrias Alimentarias,Formación y Desarrollo Integral III,2,2,0,0.0,3
+1668,Ingeniería De Industrias Alimentarias,Microbiología de Alimentos I,3,2,2,0.5,4
+1669,Ingeniería De Industrias Alimentarias,Tecnología de Alimentos I,5,3,4,0.57142857,1
+1670,Ingeniería De Industrias Alimentarias,Educación para la Vida III,1,0,2,1.0,2
+1671,Ingeniería De Industrias Alimentarias,Formación y Desarrollo Integral V,2,2,0,0.0,3
+1672,Ingeniería De Industrias Alimentarias,Legislación Alimentaria,2,1,2,0.66666667,2
+1673,Ingeniería De Industrias Alimentarias,Métodos estadísticos en Ingeniería II,3,2,2,0.5,4
+1674,Ingeniería De Industrias Alimentarias,Química de Alimentos,4,3,2,0.4,1
+1675,Ingeniería De Industrias Alimentarias,Termodinámica,4,3,2,0.4,1
+1676,Ingeniería De Industrias Alimentarias,Control de Calidad,3,2,2,0.5,4
+1677,Ingeniería De Industrias Alimentarias,Formación y Desarrollo Integral VII,2,2,0,0.0,3
+1678,Ingeniería De Industrias Alimentarias,Industria de Cereales,3,2,2,0.5,4
+1679,Ingeniería De Industrias Alimentarias,Industrias de Productos Proteicos,3,2,2,0.5,4
+1680,Ingeniería De Industrias Alimentarias,Investigación de Alimentos I,3,2,2,0.5,4
+1681,Ingeniería De Industrias Alimentarias,Transferencia de Calor,4,3,2,0.4,1
+1682,Ingeniería De Industrias Alimentarias,Evaluación Sensorial de Alimentos,4,3,2,0.4,1
+1683,Ingeniería De Industrias Alimentarias,Toxicología de Alimentos,3,2,2,0.5,4
+1684,Ingeniería De Industrias Alimentarias,Electivo I,3,1,4,0.8,4
+1685,Ingeniería De Industrias Alimentarias,Formación y Desarrollo Integral IX,2,2,0,0.0,3
+1686,Ingeniería De Industrias Alimentarias,Investigación de Alimentos III,3,2,2,0.5,4
+1687,Ingeniería De Industrias Alimentarias,Planeamiento y Control de la Producción,4,3,2,0.4,1
+1688,Ingeniería De Industrias Alimentarias,Ingeniería Administrativa,3,3,0,0.0,3
+1689,Ingeniería De Industrias Alimentarias,Desarrollo e Innovación de Productos Alimentarios,7,5,4,0.44444444,5
+1690,Ingeniería De Industrias Alimentarias,Biología,2,1,2,0.66666667,2
+1691,Ingeniería De Industrias Alimentarias,Cálculo I,4,3,2,0.4,1
+1692,Ingeniería De Industrias Alimentarias,Capacidades Comunicativas II,2,1,2,0.66666667,2
+1693,Ingeniería De Industrias Alimentarias,Formación y Desarrollo Integral II,2,2,0,0.0,3
+1694,Ingeniería De Industrias Alimentarias,Introducción a la Ingeniería de Industrias Alimentarias,2,1,2,0.66666667,2
+1695,Ingeniería De Industrias Alimentarias,Liderazgo y Desarrollo Personal,2,2,0,0.0,3
+1696,Ingeniería De Industrias Alimentarias,Química Orgánica,3,2,2,0.5,4
+1697,Ingeniería De Industrias Alimentarias,Salud y Cultura Física II,3,2,2,0.5,4
+1698,Ingeniería De Industrias Alimentarias,Análisis de Alimentos II,3,2,2,0.5,4
+1699,Ingeniería De Industrias Alimentarias,Balance de masa y energía,3,2,2,0.5,4
+1700,Ingeniería De Industrias Alimentarias,Bioquímica Nutriciónal,3,2,2,0.5,4
+1701,Ingeniería De Industrias Alimentarias,Cálculo III,3,2,2,0.5,4
+1702,Ingeniería De Industrias Alimentarias,Educación para la Vida II,1,0,2,1.0,2
+1703,Ingeniería De Industrias Alimentarias,Formación y Desarrollo Integral IV,2,2,0,0.0,3
+1704,Ingeniería De Industrias Alimentarias,Métodos estadísticos en Ingeniería I,3,2,2,0.5,4
+1705,Ingeniería De Industrias Alimentarias,Microbiología de Alimentos II,3,2,2,0.5,4
+1706,Ingeniería De Industrias Alimentarias,Bioquímica de Alimentos,4,2,4,0.66666667,1
+1707,Ingeniería De Industrias Alimentarias,Educación para la Vida IV,1,0,2,1.0,2
+1708,Ingeniería De Industrias Alimentarias,Formación y Desarrollo Integral VI,2,2,0,0.0,3
+1709,Ingeniería De Industrias Alimentarias,Gestión de la Higiene y Saneamiento de los Alimentos,5,3,4,0.57142857,1
+1710,Ingeniería De Industrias Alimentarias,Tecnología de Alimentos II,5,3,4,0.57142857,1
+1711,Ingeniería De Industrias Alimentarias,Transferencia de Momentum,4,3,2,0.4,1
+1712,Ingeniería De Industrias Alimentarias,Costos Industriales,3,2,2,0.5,4
+1713,Ingeniería De Industrias Alimentarias,Formación y Desarrollo Integral VIII,2,2,0,0.0,3
+1714,Ingeniería De Industrias Alimentarias,Investigación de Alimentos II,3,2,2,0.5,4
+1715,Ingeniería De Industrias Alimentarias,Seguridad Industrial,3,2,2,0.5,4
+1716,Ingeniería De Industrias Alimentarias,Transferencia de Masa,4,3,2,0.4,1
+1717,Ingeniería De Industrias Alimentarias,Maquinarias y Equipos en la Industria Alimentaria,4,2,4,0.66666667,1
+1718,Ingeniería De Industrias Alimentarias,Industria de Panificación,4,2,4,0.66666667,1
+1719,Ingeniería De Industrias Alimentarias,Diseño de Fábricas,3,2,2,0.5,4
+1720,Ingeniería De Industrias Alimentarias,Electivo II,3,2,2,0.5,4
+1721,Ingeniería De Industrias Alimentarias,Formación y Desarrollo Integral X,2,2,0,0.0,3
+1722,Ingeniería De Industrias Alimentarias,Gestión Operativa para la Agroexportación,3,3,0,0.0,3
+1723,Ingeniería De Industrias Alimentarias,Trabajo Académico de Grado,3,2,2,0.5,4
+1724,Ingeniería De Industrias Alimentarias,Formulación y Evaluación de Proyectos,3,2,2,0.5,4
+1725,Ingeniería De Industrias Alimentarias,Industrias de Aceites y Grasas,3,2,2,0.5,4
+1727,Ingeniería De Industrias Alimentarias,Formación Cristiana I,2,2,0,0.0,3
+1728,Ingeniería De Industrias Alimentarias,Gestión para el aprendizaje y la Investigación,2,1,2,0.66666667,2
+1729,Ingeniería De Industrias Alimentarias,Herramientas Virtuales para el Aprendizaje,2,1,2,0.66666667,2
+1730,Ingeniería De Industrias Alimentarias,Matemática,4,3,2,0.4,1
+1731,Ingeniería De Industrias Alimentarias,Biología,3,2,2,0.5,4
+1732,Ingeniería De Industrias Alimentarias,Capacidades Comunicativas I,3,2,2,0.5,4
+1733,Ingeniería De Industrias Alimentarias,Química Inorgánica,4,3,2,0.4,1
+1734,Ingeniería De Industrias Alimentarias,Formación Cristiana III,2,2,0,0.0,3
+1738,Ingeniería De Industrias Alimentarias,Física,4,3,2,0.4,1
+1739,Ingeniería De Industrias Alimentarias,Análisis de Alimentos,4,2,4,0.66666667,1
+1741,Ingeniería De Industrias Alimentarias,Microbiología de Alimentos,4,3,2,0.4,1
+1742,Ingeniería De Industrias Alimentarias,Formación Cristiana V,2,2,0,0.0,3
+1744,Ingeniería De Industrias Alimentarias,Métodos Estadísticos para la Investigación II,4,3,2,0.4,1
+1745,Ingeniería De Industrias Alimentarias,Tecnología de Alimentos,5,4,2,0.33333333,1
+1746,Ingeniería De Industrias Alimentarias,Métodos Numéricos,4,3,2,0.4,1
+1749,Ingeniería De Industrias Alimentarias,Formación Cristiana VII,2,2,0,0.0,3
+1750,Ingeniería De Industrias Alimentarias,Metodología de la Investigación,3,2,2,0.5,4
+1751,Ingeniería De Industrias Alimentarias,Fenómenos de Transporte II,4,3,2,0.4,1
+1752,Ingeniería De Industrias Alimentarias,Industria de Panificación,4,1,6,0.85714286,1
+1753,Ingeniería De Industrias Alimentarias,Costos Industriales,4,2,4,0.66666667,1
+1754,Ingeniería De Industrias Alimentarias,Gestión de la Inocuidad en la Industria Alimentaria,4,2,4,0.66666667,1
+1755,Ingeniería De Industrias Alimentarias,Formación Cristiana IX,2,2,0,0.0,3
+1756,Ingeniería De Industrias Alimentarias,Industrias Lácteas,4,1,6,0.85714286,1
+1757,Ingeniería De Industrias Alimentarias,Evaluación Sensorial de Alimentos,4,2,4,0.66666667,1
+1758,Ingeniería De Industrias Alimentarias,Gestión Operativa para la Agroexportación,4,2,4,0.66666667,1
+1759,Ingeniería De Industrias Alimentarias,Planificación y Control de la Producción,5,2,6,0.75,5
+1760,Ingeniería De Industrias Alimentarias,Formación Cristiana II,2,2,0,0.0,3
+1762,Ingeniería De Industrias Alimentarias,Capacidades Comunicativas II,3,2,2,0.5,4
+1765,Ingeniería De Industrias Alimentarias,Introducción a la Ingeniería de Industrias Alimentarias,3,2,2,0.5,4
+1766,Ingeniería De Industrias Alimentarias,Química Orgánica,4,3,2,0.4,1
+1767,Ingeniería De Industrias Alimentarias,Microbiología General,3,2,2,0.5,4
+1768,Ingeniería De Industrias Alimentarias,Formación Cristiana IV,2,2,0,0.0,3
+1770,Ingeniería De Industrias Alimentarias,Métodos Estadísticos para la Investigación I,3,1,4,0.8,4
+1771,Ingeniería De Industrias Alimentarias,Cálculo III,4,3,2,0.4,1
+1772,Ingeniería De Industrias Alimentarias,Fisicoquímica de Alimentos,4,3,2,0.4,1
+1773,Ingeniería De Industrias Alimentarias,Análisis Instrumental de Alimentos,4,2,4,0.66666667,1
+1774,Ingeniería De Industrias Alimentarias,Bioquímica de Alimentos,4,3,2,0.4,1
+1775,Ingeniería De Industrias Alimentarias,Formación Cristiana VI,2,2,0,0.0,3
+1777,Ingeniería De Industrias Alimentarias,Industria de Cereales,4,1,6,0.85714286,1
+1778,Ingeniería De Industrias Alimentarias,Industria de Alimentos Mínimamente Procesados,4,3,2,0.4,1
+1779,Ingeniería De Industrias Alimentarias,Fenómenos de Transporte I,4,3,2,0.4,1
+1781,Ingeniería De Industrias Alimentarias,Control de Calidad de Alimentos,4,3,2,0.4,1
+1782,Ingeniería De Industrias Alimentarias,Sistema Integrado de Gestión en la Industria Alimentaria,4,2,4,0.66666667,1
+1783,Ingeniería De Industrias Alimentarias,Diseño de Fábricas Agroalimentarias,4,2,4,0.66666667,1
+1784,Ingeniería De Industrias Alimentarias,Industria de Productos Proteicos,4,1,6,0.85714286,1
+1785,Ingeniería De Industrias Alimentarias,Formación Cristiana VIII,2,2,0,0.0,3
+1786,Ingeniería De Industrias Alimentarias,Investigación en Alimentos,2,1,2,0.66666667,2
+1787,Ingeniería De Industrias Alimentarias,Fenómenos de Transporte III,4,3,2,0.4,1
+1788,Ingeniería De Industrias Alimentarias,Formación Cristiana X 1/2,2,2,0,0.0,3
+1789,Ingeniería De Industrias Alimentarias,Seminario de Tesis,3,2,2,0.5,4
+1790,Ingeniería De Industrias Alimentarias,Desarrollo e Innovación de Productos Alimentarios,8,6,4,0.4,5
+1792,Ingeniería De Industrias Alimentarias,Formulación de Proyectos de Inversión,4,2,4,0.66666667,1
+1794,Ingeniería De Industrias Alimentarias,Salud y Cultura Física I,2,0,4,1.0,2
+1798,Ingeniería De Industrias Alimentarias,Fundamentos de Matemática,4,3,2,0.4,1
+1828,Ingeniería De Industrias Alimentarias,Salud y Cultura Física II,2,0,4,1.0,2
+1852,Ingeniería De Industrias Alimentarias,Diseño de Fábricas Alimentarias,4,2,4,0.66666667,1
+1922,Ingeniería De Industrias Alimentarias,1/2 Seminario de Tesis,3,2,2,0.5,4
+1924,Ingeniería De Industrias Alimentarias,Formación Cristiana X,2,2,0,0.0,3
+1928,Ingeniería De Industrias Alimentarias,Comunicación Oral y Escrita,4,3,2,0.4,1
+1929,Ingeniería De Industrias Alimentarias,Fundamentos de Matemática,3,2,2,0.5,4
+1930,Ingeniería De Industrias Alimentarias,Desarrollo Personal I,2,1,2,0.66666667,2
+1935,Ingeniería De Industrias Alimentarias,Talleres para la Vida II,1,0,2,1.0,2
+1939,Ingeniería De Industrias Alimentarias,Química de Alimentos,3,2,2,0.5,4
+1942,Ingeniería De Industrias Alimentarias,Estadística Aplicada para la Investigación II,4,3,2,0.4,1
+1945,Ingeniería De Industrias Alimentarias,Tecnología de Alimentos,5,3,4,0.57142857,1
+1954,Ingeniería De Industrias Alimentarias,Gestión Operativa para la Agroexportación,3,2,2,0.5,4
+1958,Ingeniería De Industrias Alimentarias,Investigación I,3,2,2,0.5,4
+1961,Ingeniería De Industrias Alimentarias,Tecnologías para el aprendizaje,2,1,2,0.66666667,2
+1962,Ingeniería De Industrias Alimentarias,Talleres para la Vida I,1,0,2,1.0,2
+1963,Ingeniería De Industrias Alimentarias,Desarrollo Personal II,2,0,4,1.0,2
+1968,Ingeniería De Industrias Alimentarias,Educación Ambiental y Desarrollo Sostenible,1,0,2,1.0,2
+1969,Ingeniería De Industrias Alimentarias,Estadística Aplicada para la Investigación I,3,1,4,0.8,4
+1978,Ingeniería De Industrias Alimentarias,Proyecto Integrador,4,2,4,0.66666667,1
+1982,Ingeniería De Industrias Alimentarias,Electivo I,2,2,0,0.0,3
+1983,Ingeniería De Industrias Alimentarias,Simulación y Optimización de Procesos,3,2,2,0.5,4
+1984,Ingeniería De Industrias Alimentarias,Industria de Productos Proteicos,4,2,4,0.66666667,1
+1987,Ingeniería De Industrias Alimentarias,1/2 Formación Cristiana X,2,2,0,0.0,3
+1988,Ingeniería De Industrias Alimentarias,Investigación II,4,2,4,0.66666667,1
+1989,Ingeniería De Industrias Alimentarias,Proyecto Integrador de Fin de Carrera: Innovación en la Industria Alimentaria,4,2,4,0.66666667,1
+1990,Ingeniería De Industrias Alimentarias,Planificación y Control de la Producción,4,2,4,0.66666667,1
+1991,Ingeniería De Industrias Alimentarias,Gestión por Procesos,4,2,4,0.66666667,1
+2122,Ingeniería De Sistemas,Capacidades Comunicativas I,2,1,2,0.66666667,2
+2125,Ingeniería De Sistemas,Introducción a la Ingeniería de Sistemas,3,2,2,0.5,4
+2126,Ingeniería De Sistemas,Fundamentos de la Matematica,3,2,2,0.5,4
+2127,Ingeniería De Sistemas,Salud y Cultura Física I,3,2,2,0.5,4
+2128,Ingeniería De Sistemas,Técnicas de Estudio e Investigación,2,1,2,0.66666667,2
+2129,Ingeniería De Sistemas,Administración de Base de Datos I,4,2,4,0.66666667,1
+2130,Ingeniería De Sistemas,Cálculo II,3,2,2,0.5,4
+2131,Ingeniería De Sistemas,Educación para la Vida I,1,0,2,1.0,2
+2132,Ingeniería De Sistemas,Física,3,2,2,0.5,4
+2133,Ingeniería De Sistemas,Formación y Desarrollo Integral III,2,2,0,0.0,3
+2134,Ingeniería De Sistemas,Ingeniería de Requerimientos,3,2,2,0.5,4
+2135,Ingeniería De Sistemas,Introducción a la Filosofía,2,2,0,0.0,3
+2136,Ingeniería De Sistemas,Lenguaje de Programación I,4,2,4,0.66666667,1
+2137,Ingeniería De Sistemas,Contabilidad,3,2,2,0.5,4
+2138,Ingeniería De Sistemas,Desarrollo de Aplicaciones Distribuidas,3,2,2,0.5,4
+2139,Ingeniería De Sistemas,Educación para la Vida III,1,0,2,1.0,2
+2140,Ingeniería De Sistemas,Formación y Desarrollo Integral V,2,2,0,0.0,3
+2141,Ingeniería De Sistemas,Ingeniería de Software I,4,3,2,0.4,1
+2142,Ingeniería De Sistemas,Métodos Numéricos,3,2,2,0.5,4
+2143,Ingeniería De Sistemas,Redes y Comunicaciones I,3,2,2,0.5,4
+2144,Ingeniería De Sistemas,Teoría de Sistemas,3,2,2,0.5,4
+2145,Ingeniería De Sistemas,Estadística General,3,2,2,0.5,4
+2146,Ingeniería De Sistemas,Formación y Desarrollo Integral VII,2,2,0,0.0,3
+2147,Ingeniería De Sistemas,Gestión de Centros de Datos,4,2,4,0.66666667,1
+2148,Ingeniería De Sistemas,Ingeniería Administrativa,3,2,2,0.5,4
+2149,Ingeniería De Sistemas,Inteligencia de Negocios,3,2,2,0.5,4
+2150,Ingeniería De Sistemas,Simulación de Sistemas,3,2,2,0.5,4
+2151,Ingeniería De Sistemas,Taller de Seguimiento y Control de Proyectos Informáticos,3,2,2,0.5,4
+2152,Ingeniería De Sistemas,Electivo II,3,2,2,0.5,4
+2153,Ingeniería De Sistemas,Formación y Desarrollo Integral IX,2,2,0,0.0,3
+2154,Ingeniería De Sistemas,Gestión de Servicios de TI,4,2,4,0.66666667,1
+2155,Ingeniería De Sistemas,Inteligencia Artificial,4,2,4,0.66666667,1
+2156,Ingeniería De Sistemas,Seguridad de la Información,4,2,4,0.66666667,1
+2157,Ingeniería De Sistemas,Tesis I,4,2,3,0.6,1
+2158,Ingeniería De Sistemas,Álgebra Superior,3,2,2,0.5,4
+2159,Ingeniería De Sistemas,Cálculo I,3,2,2,0.5,4
+2160,Ingeniería De Sistemas,Capacidades Comunicativas II,2,1,2,0.66666667,2
+2161,Ingeniería De Sistemas,Educación Ambiental y Desarrollo Sostenible,2,2,0,0.0,3
+2162,Ingeniería De Sistemas,Formación y Desarrollo Integral II,2,2,0,0.0,3
+2163,Ingeniería De Sistemas,Liderazgo y Desarrollo Personal,2,2,0,0.0,3
+2164,Ingeniería De Sistemas,Programación Orientada a Objetos,4,2,4,0.66666667,1
+2165,Ingeniería De Sistemas,Salud y Cultura Física II,3,2,2,0.5,4
+2166,Ingeniería De Sistemas,Administración de Base de Datos II,3,2,2,0.5,4
+2167,Ingeniería De Sistemas,Análisis y Diseño de Sistemas,3,2,2,0.5,4
+2168,Ingeniería De Sistemas,Arquitectura de Computadoras,3,2,2,0.5,4
+2169,Ingeniería De Sistemas,Cálculo III,3,2,2,0.5,4
+2170,Ingeniería De Sistemas,Educación para la Vida II,1,0,2,1.0,2
+2171,Ingeniería De Sistemas,Formación y Desarrollo Integral IV,2,2,0,0.0,3
+2172,Ingeniería De Sistemas,Lenguaje de Programación II,4,2,4,0.66666667,1
+2173,Ingeniería De Sistemas,Sistemas Operativos,3,2,2,0.5,4
+2174,Ingeniería De Sistemas,Desarrollo de Aplicaciónes Móviles,4,2,4,0.66666667,1
+2175,Ingeniería De Sistemas,Educación para la Vida IV,1,0,2,1.0,2
+2176,Ingeniería De Sistemas,Formación y Desarrollo Integral VI,2,2,0,0.0,3
+2177,Ingeniería De Sistemas,Formulación y Evaluación de Proyectos Informáticos,3,2,2,0.5,4
+2178,Ingeniería De Sistemas,Gestión de Procesos,3,2,2,0.5,4
+2179,Ingeniería De Sistemas,Ingeniería de Software II,3,2,2,0.5,4
+2180,Ingeniería De Sistemas,Redes y Comunicaciones II,3,2,2,0.5,4
+2181,Ingeniería De Sistemas,Sistemas Dinámicos,3,2,2,0.5,4
+2182,Ingeniería De Sistemas,Electivo I,3,2,2,0.5,4
+2183,Ingeniería De Sistemas,Emprendedorismo Informático,3,2,2,0.5,4
+2184,Ingeniería De Sistemas,Formación y Desarrollo Integral VIII,2,2,0,0.0,3
+2185,Ingeniería De Sistemas,Mejora de Procesos y Calidad Total,3,2,2,0.5,4
+2186,Ingeniería De Sistemas,Métodos Estadísticos para la Investigación,3,2,2,0.5,4
+2187,Ingeniería De Sistemas,Planificación Estratégica de Tecnologías de Información,3,2,2,0.5,4
+2188,Ingeniería De Sistemas,Seguridad Informática,4,2,4,0.66666667,1
+2189,Ingeniería De Sistemas,Auditoría de Sistemas,4,2,4,0.66666667,1
+2190,Ingeniería De Sistemas,Electivo III,4,2,4,0.66666667,1
+2191,Ingeniería De Sistemas,Electivo IV,4,2,4,0.66666667,1
+2192,Ingeniería De Sistemas,Formación y Desarrollo Integral X,2,2,0,0.0,3
+2193,Ingeniería De Sistemas,Tesis II,5,2,6,0.75,5
+2194,Ingeniería De Sistemas,Gestión para el aprendizaje y la Investigación,2,1,2,0.66666667,2
+2195,Ingeniería De Sistemas,Fundamentos de Matemática,5,4,2,0.33333333,1
+2196,Ingeniería De Sistemas,Fundamentos de Programación,4,2,4,0.66666667,1
+2198,Ingeniería De Sistemas,Capacidades Comunicativas I,3,2,2,0.5,4
+2199,Ingeniería De Sistemas,Formación Cristiana I,2,2,0,0.0,3
+2201,Ingeniería De Sistemas,Formación Cristiana III,2,2,0,0.0,3
+2203,Ingeniería De Sistemas,Cálculo II,5,4,2,0.33333333,1
+2204,Ingeniería De Sistemas,Física I,4,3,2,0.4,1
+2205,Ingeniería De Sistemas,Lenguaje de Programación I,3,2,2,0.5,4
+2207,Ingeniería De Sistemas,Administración de Base de Datos I,3,2,2,0.5,4
+2208,Ingeniería De Sistemas,Investigación I,3,2,2,0.5,4
+2210,Ingeniería De Sistemas,Formulación y Evaluación de Proyectos de Tecnologías de Información,3,2,2,0.5,4
+2213,Ingeniería De Sistemas,Investigación II,3,2,2,0.5,4
+2215,Ingeniería De Sistemas,Matemática Discreta,3,2,2,0.5,4
+2216,Ingeniería De Sistemas,Formación Cristiana V,2,2,0,0.0,3
+2217,Ingeniería De Sistemas,Formación Cristiana VII,2,2,0,0.0,3
+2220,Ingeniería De Sistemas,Redes Informáticas II,3,2,2,0.5,4
+2221,Ingeniería De Sistemas,Análisis Multivariado,3,2,2,0.5,4
+2223,Ingeniería De Sistemas,Virtualización de Servicios Tecnológicos Cloud Computing,3,2,2,0.5,4
+2224,Ingeniería De Sistemas,Pruebas y Despliegue del Software,3,2,2,0.5,4
+2225,Ingeniería De Sistemas,Formación Cristiana IX,2,2,0,0.0,3
+2226,Ingeniería De Sistemas,Investigación IV,3,2,2,0.5,4
+2227,Ingeniería De Sistemas,Big Data,3,2,2,0.5,4
+2229,Ingeniería De Sistemas,Seguridad Informática,3,2,2,0.5,4
+2230,Ingeniería De Sistemas,Emprendedorismo,3,2,2,0.5,4
+2231,Ingeniería De Sistemas,Gobierno de Tecnologías de Información,3,2,2,0.5,4
+2233,Ingeniería De Sistemas,Formación Cristiana II,2,2,0,0.0,3
+2237,Ingeniería De Sistemas,Capacidades Comunicativas II,3,2,2,0.5,4
+2238,Ingeniería De Sistemas,Cálculo I,5,4,2,0.33333333,1
+2239,Ingeniería De Sistemas,Álgebra Lineal,3,2,2,0.5,4
+2240,Ingeniería De Sistemas,Programación Orientada a Objetos,3,2,2,0.5,4
+2241,Ingeniería De Sistemas,Formación Cristiana IV,2,2,0,0.0,3
+2244,Ingeniería De Sistemas,Cálculo III,5,4,2,0.33333333,1
+2245,Ingeniería De Sistemas,Física II,4,3,2,0.4,1
+2248,Ingeniería De Sistemas,Lenguaje de Programación II,3,2,2,0.5,4
+2249,Ingeniería De Sistemas,Formación Cristiana VI,2,2,0,0.0,3
+2250,Ingeniería De Sistemas,Desarrollo de Aplicaciones Móviles,3,2,2,0.5,4
+2252,Ingeniería De Sistemas,Redes Informáticas I,3,2,2,0.5,4
+2253,Ingeniería De Sistemas,Ingeniería de Software I,3,2,2,0.5,4
+2256,Ingeniería De Sistemas,Seguimiento y Control de Proyectos Informáticos,3,2,2,0.5,4
+2257,Ingeniería De Sistemas,Formación Cristiana VIII,2,2,0,0.0,3
+2261,Ingeniería De Sistemas,Minería de datos,3,2,2,0.5,4
+2262,Ingeniería De Sistemas,Inteligencia Artificial,3,2,2,0.5,4
+2263,Ingeniería De Sistemas,Investigación III,3,2,2,0.5,4
+2264,Ingeniería De Sistemas,Cloud Computing,3,2,2,0.5,4
+2265,Ingeniería De Sistemas,Formación Cristiana X,2,2,0,0.0,3
+2266,Ingeniería De Sistemas,Investigación V,3,2,2,0.5,4
+2267,Ingeniería De Sistemas,Arquitectura Empresarial,3,2,2,0.5,4
+2268,Ingeniería De Sistemas,Seguridad de la Información,3,2,2,0.5,4
+2269,Ingeniería De Sistemas,Auditoría de Sistemas,3,2,2,0.5,4
+2274,Ingeniería De Sistemas,Fundamentos de Matemática,4,3,2,0.4,1
+2275,Ingeniería De Sistemas,Salud y Cultura Física I,2,0,4,1.0,2
+2292,Ingeniería De Sistemas,Matemática Discreta,4,3,2,0.4,1
+2301,Ingeniería De Sistemas,Virtualización de Servicios Tecnológicos,3,2,2,0.5,4
+2311,Ingeniería De Sistemas,Salud y Cultura Física II,2,0,4,1.0,2
+2426,Ingeniería De Sistemas,Comunicación Oral y Escrita,4,3,2,0.4,1
+2427,Ingeniería De Sistemas,Fundamentos de Matemática,3,2,2,0.5,4
+2428,Ingeniería De Sistemas,Desarrollo Personal I,2,1,2,0.66666667,2
+2429,Ingeniería De Sistemas,Fundamentos de Programación,5,3,4,0.57142857,1
+2432,Ingeniería De Sistemas,Educación Ambiental y Desarrollo Sostenible,1,0,2,1.0,2
+2433,Ingeniería De Sistemas,Talleres para la Vida I,1,0,2,1.0,2
+2434,Ingeniería De Sistemas,Cálculo II,4,3,2,0.4,1
+2440,Ingeniería De Sistemas,Estadística para la Investigación,3,2,2,0.5,4
+2463,Ingeniería De Sistemas,Álgebra Lineal,4,3,2,0.4,1
+2464,Ingeniería De Sistemas,Desarrollo Personal II,2,0,4,1.0,2
+2465,Ingeniería De Sistemas,Programación Orientada a Objetos,5,3,4,0.57142857,1
+2466,Ingeniería De Sistemas,Cálculo I,4,3,2,0.4,1
+2468,Ingeniería De Sistemas,Talleres para la Vida II,1,0,2,1.0,2
+2470,Ingeniería De Sistemas,Cálculo III,4,3,2,0.4,1
+2472,Ingeniería De Sistemas,Análisis y Diseño de Sistemas de Información,3,2,2,0.5,4
+2474,Ingeniería De Sistemas,Sistemas de Información,2,1,2,0.66666667,2
+2482,Ingeniería De Sistemas,Proyecto Integrador I,3,2,2,0.5,4
+2489,Ingeniería De Sistemas,Proyecto Integrador II,3,2,2,0.5,4
+2501,Ingeniería De Sistemas,Introducción a las Ciencias de la Computación,3,2,2,0.5,4
+2637,Ingeniería De Sistemas,Proyecto Integrador de Fin de Carrera,3,2,2,0.5,4

@@ -1,0 +1,5 @@
+{
+  "criterio": "Comparar k=2..5 por silhouette y revisar estabilidad ARI entre semillas. No demuestra utilidad institucional.",
+  "pregunta": "¿Qué perfiles curriculares agrupan cursos similares por créditos y proporción de horas prácticas?",
+  "uso": "Exploración para revisión académica. No asigna docentes ni predice rendimiento."
+}

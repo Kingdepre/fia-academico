@@ -1,0 +1,32 @@
+[
+  {
+    "ruta": "/actuator/health",
+    "http": 200,
+    "registros": null
+  },
+  {
+    "ruta": "/api/v1/planes",
+    "http": 200,
+    "registros": 39
+  },
+  {
+    "ruta": "/api/v1/cursos",
+    "http": 200,
+    "registros": 2642
+  },
+  {
+    "ruta": "/api/v1/cursos/resumen?planId=37",
+    "http": 200,
+    "registros": null
+  },
+  {
+    "ruta": "/v3/api-docs",
+    "http": 200,
+    "registros": null
+  },
+  {
+    "ruta": "/api/v1/estudiantes",
+    "http": 401,
+    "prueba": "acceso anónimo rechazado"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "actualizar": "python analitica/pipeline.py --base-url http://127.0.0.1:18083",
+  "ejecucion": "python analitica/pipeline.py --offline",
+  "modo": "reporte local reproducible",
+  "monitoreo": "Revisar cambios de catálogo, exclusiones, silhouette y tamaños de grupos antes de usar los resultados.",
+  "salida": "analitica/resultados/informe.html"
+}

@@ -1,0 +1,47 @@
+{
+  "deduplicacion": "escuela + nombre normalizado + créditos + HT + HP",
+  "escalado": "StandardScaler",
+  "excluidos": [
+    {
+      "id": 93,
+      "motivo": "horas ambiguas o valores fuera del rango conservador"
+    },
+    {
+      "id": 164,
+      "motivo": "horas ambiguas o valores fuera del rango conservador"
+    },
+    {
+      "id": 240,
+      "motivo": "horas ambiguas o valores fuera del rango conservador"
+    },
+    {
+      "id": 2123,
+      "motivo": "sin fuente curricular PDF"
+    },
+    {
+      "id": 2124,
+      "motivo": "sin fuente curricular PDF"
+    },
+    {
+      "id": 2639,
+      "motivo": "sin fuente curricular PDF"
+    },
+    {
+      "id": 2640,
+      "motivo": "sin fuente curricular PDF"
+    },
+    {
+      "id": 2641,
+      "motivo": "sin fuente curricular PDF"
+    },
+    {
+      "id": 2657,
+      "motivo": "sin fuente curricular PDF"
+    }
+  ],
+  "rango_conservador": "0<=HT,HP<=16, HT+HP>0. Se excluyen magnitudes ambiguas, sin convertirlas a semanas.",
+  "variables": [
+    "creditos",
+    "hp/(ht+hp)"
+  ]
+}

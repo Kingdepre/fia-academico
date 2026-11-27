@@ -1,0 +1,10 @@
+target/
+data/
+.env
+*.log
+.venv/
+__pycache__/
+frontend/node_modules/
+frontend/.angular/
+frontend/dist/
+analitica/resultados-repeticion/

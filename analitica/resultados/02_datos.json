@@ -1,0 +1,11 @@
+{
+  "cursos_api": 2642,
+  "cursos_modelados": 766,
+  "duplicados_entre_versiones": 1867,
+  "excluidos": 9,
+  "motivos_exclusion": {
+    "horas ambiguas o valores fuera del rango conservador": 3,
+    "sin fuente curricular PDF": 6
+  },
+  "planes": 39
+}

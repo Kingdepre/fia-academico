@@ -1,0 +1,24 @@
+FIA ACADÉMICO — ENTREGA ACADÉMICA
+
+1. Extraer toda la carpeta del ZIP.
+2. Instalar OpenJDK 21 o posterior y comprobar java -version.
+3. Ejecutar iniciar-entrega.cmd y abrir http://127.0.0.1:18083/portal/
+   Demo: admin / AdminFia2026!
+4. Para exponer, abrir FIA_Academico_Presentacion.pptx.
+5. El informe está en FIA_Academico_Informe_Tecnico.docx.
+6. Para reproducir el análisis, instalar Python 3.12 y ejecutar
+   replicar-analisis.cmd. La primera instalación necesita Internet.
+7. Abrir analitica/resultados/informe.html para ver los resultados.
+
+La guía FIA_Academico_Guia.pdf y README-CRISP-DM.md detallan los comandos,
+Swagger, resultados, límites, solución de problemas y publicación en GitHub.
+Las capturas reales están en evidencias/capturas/.
+
+El JAR original ejecutable se conserva. La mejora incorpora el módulo
+analítico, la licencia del código propio, la semilla de alumnos ficticios,
+los scripts de réplica y la documentación. El análisis usa la API propia.
+La demo comprobada utiliza H2. Oracle y Keycloak no fueron verificados.
+Las pruebas históricas de docs/ pertenecen a la versión original.
+
+La publicación en GitHub queda a cargo del autor. El ZIP incluye el JAR;
+en GitHub se puede adjuntar a una Release, ya que target/ está en .gitignore.
